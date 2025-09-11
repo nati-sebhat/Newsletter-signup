@@ -1,6 +1,6 @@
 <!-- Please update value in the {}  -->
 
-<h1 align="center">{Your project name} | devChallenges</h1>
+<h1 align="center">{Newsletter-signup} | devChallenges</h1>
 
 <div align="center">
    Solution for a challenge <a href="https://devchallenges.io/challenge/join-our-newsletter" target="_blank">Join Our Newsletter</a> from <a href="http://devchallenges.io" target="_blank">devChallenges.io</a>.
@@ -27,7 +27,7 @@
 ## Table of Contents
 
 - [Overview](#overview)
-  - [What I learned](#what-i-learned)
+- [What I learned](#what-i-learned)
 - [Built with](#built-with)
 - [Features](#features)
 - [Author](#author)
@@ -37,7 +37,7 @@
 
 ## Overview
 
-![screenshot](Join Our Newsletter.png)
+![Website Screenshot](./Join Our Newsletter.png)
 
 
 
@@ -58,7 +58,7 @@ I learned how to use the position value in css and how to place different conten
 
 ## Features
 
-Just a here section for a newsletter signup page
+Just a hero section for a newsletter signup page
 
 
 
