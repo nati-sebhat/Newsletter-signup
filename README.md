@@ -37,7 +37,8 @@
 
 ## Overview
 
-![Website Screenshot](./Join Our Newsletter.png)
+![screenshot](./screenshot.png)
+
 
 
 

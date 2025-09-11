@@ -6,3 +6,5 @@
 .DS_Store
 .prettierignore
 
+config.bat
+node_modules
